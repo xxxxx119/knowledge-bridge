@@ -10,7 +10,7 @@ ChatGPT・Claude・Codex・Claude Codeなどを切り替えるたびに、過去
 
 ## 仕組み
 
-![Knowledge Bridgeの仕組み](architecture_jp.png)
+![Knowledge Bridgeの仕組み](%E8%A4%87%E6%95%B0AI%E5%85%B1%E9%80%9A%E7%9F%A5%E8%AD%98%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF.png)
 
 図の2つのプロジェクトは例です。各プロジェクトには、利用者自身が管理する外部の知識正本を一つ設けます。矢印は取得・保存・読み戻しという概念的な操作を示しており、通信プロトコルそのものではありません。AIの順番は自由です。
 
@@ -46,7 +46,7 @@ ChatGPT・Claude・Codex・Claude Codeなどを切り替えるたびに、過去
 
 - [日本語版構築プロンプト](SETUP_PROMPT_JP.md)
 - [英語版構築プロンプト](SETUP_PROMPT_EN.md)
-- `architecture_jp.png` / `architecture_en.png`：仕組みの画像（まだ表示されない場合は未登録）
+- [日本語版の仕組み画像](%E8%A4%87%E6%95%B0AI%E5%85%B1%E9%80%9A%E7%9F%A5%E8%AD%98%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF.png) / [英語版の仕組み画像](%E8%A4%87%E6%95%B0AI%E3%81%A7%E5%85%B1%E6%9C%89%E7%9F%A5%E8%AD%98%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%8C%E6%A9%9F%E8%83%BD%E3%81%99%E3%82%8B%E4%BB%95%E7%B5%84%E3%81%BF.png)
 - [MITライセンス](LICENSE)
 
 ## 試験結果の共有
