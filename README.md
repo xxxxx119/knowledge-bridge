@@ -10,7 +10,7 @@ The goal is to reduce repeated explanations and copying of project context when 
 
 ## How it works
 
-![Knowledge Bridge architecture (English)](architecture_en.png)
+![Knowledge Bridge architecture (English)](%E8%A4%87%E6%95%B0AI%E3%81%A7%E5%85%B1%E6%9C%89%E7%9F%A5%E8%AD%98%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%8C%E6%A9%9F%E8%83%BD%E3%81%99%E3%82%8B%E4%BB%95%E7%B5%84%E3%81%BF.png)
 
 The illustration shows two example projects; each has its own external, user-controlled source of truth. The arrows represent conceptual read, write, and readback operations, not a network protocol. AI assistants can be used in any order.
 
@@ -53,7 +53,7 @@ Independent reproduction by third parties, general portability across environmen
 | [SETUP_PROMPT_EN.md](SETUP_PROMPT_EN.md) | Environment-adaptive setup prompt (English) |
 | [SETUP_PROMPT_JP.md](SETUP_PROMPT_JP.md) | Environment-adaptive setup prompt (Japanese) |
 | [README_JP.md](README_JP.md) | Japanese introduction and usage |
-| `architecture_en.png` / `architecture_jp.png` | Optional architecture illustrations; if not yet visible, the images have not been uploaded |
+| [English illustration](%E8%A4%87%E6%95%B0AI%E3%81%A7%E5%85%B1%E6%9C%89%E7%9F%A5%E8%AD%98%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%8C%E6%A9%9F%E8%83%BD%E3%81%99%E3%82%8B%E4%BB%95%E7%B5%84%E3%81%BF.png) / [Japanese illustration](%E8%A4%87%E6%95%B0AI%E5%85%B1%E9%80%9A%E7%9F%A5%E8%AD%98%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF.png) | Architecture illustrations |
 | [LICENSE](LICENSE) | MIT license |
 
 ## Feedback
